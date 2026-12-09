@@ -1,0 +1,24 @@
+versao: 1
+atualizado_em: 2026-09-20
+renda:
+  liquida_mensal: 0
+  previsibilidade: fixa      # fixa | variavel | mista
+  prazo_medio_recebimento_dias: 0
+fase: 1
+pilares:
+  - nome: essencial
+    teto_percentual: 0
+  - nome: estilo_de_vida
+    teto_percentual: 0
+  - nome: aquisicoes
+    teto_percentual: 0
+  - nome: crescimento
+    teto_percentual: 0
+metas:
+  reserva_meses_alvo: 6
+  definidas_em: 2026-09-20
+premissas:
+  moradia_custo_all_in: 0
+  composicao_familiar: ""
+  ultima_mudanca_relevante: 2026-09-20
+dividas: []
